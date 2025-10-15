@@ -18,7 +18,7 @@ Over the next 15 days, I'll be posting 15 thought-provoking questions each day t
 ### Question 1
 **What's the best strategy for managing breaking changes in a public API when you have thousands of dependent repositories?**
 
-**Selected Answer by @<user_name>:**
+**Selected Answer by @:*https://github.com/Soundarya290405*
 Implement semantic versioning strictly, provide detailed migration guides, offer deprecation warnings in advance (ideally 6-12 months), maintain backward compatibility for at least one major version, and consider running automated tools to identify affected repositories. Communicate through changelogs, blog posts, and direct outreach to major dependents.
 
 ---
@@ -26,7 +26,7 @@ Implement semantic versioning strictly, provide detailed migration guides, offer
 ### Question 2
 **How do you handle code review conflicts when senior developers disagree on architectural decisions?**
 
-**Selected Answer by @<user_name>:**
+**Selected Answer by @:*https://github.com/Soundarya290405*
 Schedule a synchronous discussion (video call or in-person), document both perspectives, involve a neutral third party or architect if needed, run small experiments to test approaches, and establish team-wide architectural decision records (ADRs) to prevent similar conflicts. Focus on data and user impact rather than ego.
 
 ---
@@ -34,7 +34,7 @@ Schedule a synchronous discussion (video call or in-person), document both persp
 ### Question 3
 **Should unit tests be committed in the same PR as the feature, or separately? What's your team's policy?**
 
-**Selected Answer by @<user_name>:**
+**Selected Answer by @*https://github.com/yogendra-08*
 Best practice is same PR - tests should accompany the code they verify to ensure the feature is complete and working. This prevents untested code from being merged and makes review easier. Exception: when adding tests to legacy code, separate PRs may be acceptable.
 
 ---
